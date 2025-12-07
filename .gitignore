@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/csharp-learning/v17
+/.vs/dotnet-basics/CopilotIndices/17.14.734.62261
+/.vs
+/README.md
+/.gitignore
+/README.md
